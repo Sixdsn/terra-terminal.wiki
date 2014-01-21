@@ -1,6 +1,6 @@
 Welcome to the Terra-terminal wiki!
 
-* [Installation](wiki/Install)
+* [Installation](wiki/Installation)
   * [Dependencies](wiki/Install#Dependencies)
   * [Sources](wiki/Install#Sources)
   * [Build](wiki/Install#Build)
