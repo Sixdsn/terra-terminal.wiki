@@ -37,6 +37,7 @@ Build
 --
 In a shell:
 $> ./setup build && sudo ./setup install
+
 $> terra
 
 Don't be afraid of Warnings and Errors, if terra launches then everything is ok
