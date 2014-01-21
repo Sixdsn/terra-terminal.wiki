@@ -4,7 +4,7 @@ Feel free to open an [Issue] (../issues) (I will allways answer you ASAP) whenev
 - a question
 - a bug
 - a new feature
-- for help :)
+- for help :) (There is a [FAQ](FAQ))
 
 Please provide the following command outputs:
  - git branch
