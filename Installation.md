@@ -40,4 +40,4 @@ $> ./setup build && sudo ./setup install
 $> terra
 
 Don't be afraid of Warnings and Errors, if terra launches then everything is ok
-If not then open an * [Issue](wiki/Issues)
+If not then open an [Issue](wiki/Issues)
