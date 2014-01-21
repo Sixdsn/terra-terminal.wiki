@@ -9,3 +9,4 @@ Welcome to the Terra-terminal wiki!
 * [Configuration](wiki/Config)
 * [Actions](wiki/Actions)
 * [Save](wiki/Save)
+* [FAQ](wiki/FAQ)
