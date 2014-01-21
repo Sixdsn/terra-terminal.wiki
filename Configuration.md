@@ -4,9 +4,13 @@ Terra Terminal doesn't need any configuration, it is loaded with a default confi
 
 There are two files that allows you to configure Terra.
 
+Preferences
+--
 Everything in this file is configurable via the [Preferences](Preferences) Menu in Terra:
 - ~/.config/terra/main.cfg => Defines the standard behaviour, hide/show stuff's, hotkeys
 
+Layout
+--
 
 Everything in this file is saved via the [Save](Save) Button in Terra:
 - ~/.config/terra/layout.cfg => Defines the Layout of all Terra-Terminal Applications
