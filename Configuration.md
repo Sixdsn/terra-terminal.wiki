@@ -10,5 +10,3 @@ Everything in this file is configurable via the [Preferences](Preferences) Menu 
 
 Everything in this file is saved via the [Save](Save) Button in Terra:
 - ~/.config/terra/layout.cfg => Defines the Layout of all Terra-Terminal Applications
-
-And is restored at launch.
