@@ -1,7 +1,7 @@
 Welcome to the Terra-terminal wiki!
 
 * [Installation](wiki/Install)
-  * [Dependancies](wiki/Install#Deps)
+  * [Dependencies](wiki/Install#Deps)
   * [Sources](wiki/Install#Sources)
   * [Build](wiki/Install#Build)
 * [Menus](wiki/Menus)
