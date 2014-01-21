@@ -27,3 +27,5 @@ WARNING: the following files are not recognized by DistUtilsExtra.auto:
   terra/globalhotkeys/keybinder.h
   terra/globalhotkeys/testbinding.c
 ```
+
+This is caused by a know bug from python-distutils-extra, so you should not worry about.
