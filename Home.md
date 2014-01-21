@@ -1,9 +1,9 @@
 Welcome to the Terra-terminal wiki!
 
 * [Installation](wiki/Installation)
-  * [Dependencies](wiki/Install#Dependencies)
-  * [Sources](wiki/Install#Sources)
-  * [Build](wiki/Install#Build)
+  * [Dependencies](wiki/Installation#Dependencies)
+  * [Sources](wiki/Installation#Sources)
+  * [Build](wiki/Installation#Build)
 * [Menus](wiki/Menus)
 * [Preferences](wiki/Preferences)
 * [Configuration](wiki/Configuration)
