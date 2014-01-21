@@ -6,4 +6,4 @@ To view or edit your Preferencs, you can do:
 
 This will open the Preferences Menu.
 
-Your Preferences are saved are saved [here](Configuration#preferences)
+Everything is saved in the [Preferences](Configuration#preferences) File.
