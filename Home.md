@@ -5,6 +5,8 @@ Welcome to the Terra-terminal wiki!
   * [Sources](wiki/Installation#sources)
   * [Build](wiki/Installation#build)
 * [Configuration](wiki/Configuration)
+  * [Preferences](wiki/Configuration#preferences)
+  * [Layout](wiki/Configuration#layout)
 * [Save](wiki/Save)
 * [Issues](wiki/Issues)
 * [Menus](wiki/Menus)
