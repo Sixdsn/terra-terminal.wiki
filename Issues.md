@@ -2,7 +2,7 @@
 
 Feel free to open an [Issue] (../issues) (I will allways answer you ASAP)
 
-whenever if it's 
+whenever if it's:
 - a question
 - a bug
 - a new feature
