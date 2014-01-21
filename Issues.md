@@ -1,8 +1,12 @@
 --
 
-Feel free to open an [Issue] (../issues) whenever if it's a question (I will allways answer you ASAP),
+Feel free to open an [Issue] (../issues) (I will allways answer you ASAP)
 
-if you find a bug or if you want a new feature.
+whenever if it's 
+- a question
+- a bug
+- a new feature
+- for help :)
 
 Please provide the following command outputs:
  - git branch
