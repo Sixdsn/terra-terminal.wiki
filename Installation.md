@@ -3,8 +3,41 @@
 Dependencies
 --
 
+To build Terra you need to install:
+ - python (>= 2.7.1)
+ - python-dbus
+ - python-distutils-extra
+
+To run Terra you need to install:
+ - gir1.2-glib-2.0
+ - gir1.2-gtk-3.0
+ - gir1.2-vte-2.90
+ - gir1.2-gdkpixbuf-2.0
+
 Sources
 --
 
+- With GIT: git clone
+- With SVN: svn checkout
+
+Get the Stable Version (Master):
+ - Over HTTPS: https://github.com/Sixdsn/terra-terminal
+ - Over SSH: git@github.com:Sixdsn/terra-terminal
+ - Over SVN:  https://github.com/Sixdsn/terra-terminal
+
+Get the Testing Version (Develop):
+ - Over HTTPS: -b develop https://github.com/Sixdsn/terra-terminal
+ - Over SSH: -b develop git@github.com:Sixdsn/terra-terminal
+ - Over SVN:  https://github.com/Sixdsn/terra-terminal/branches/develop
+
+Ex:
+ - Get the Testing Version with GIT over SSH: git clone -b develop git@github.com:Sixdsn/terra-terminal
+
 Build
 --
+In a shell:
+$> ./setup build && sudo ./setup install
+$> terra
+
+Don't be afraid of Warnings and Errors, if terra launches then everything is ok
+If not then open an * [Issue](wiki/Issues)
