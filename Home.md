@@ -4,6 +4,7 @@ Welcome to the Terra-terminal wiki!
   * [Dependencies](wiki/Installation#wiki-dependencies)
   * [Sources](wiki/Installation#wiki-sources)
   * [Build](wiki/Installation#wiki-build)
+  * [Create Package](https://github.com/Sixdsn/terra-terminal/wiki/Installation#wiki-create-a-debian-package)
 * [Configuration](wiki/Configuration)
   * [Preferences](wiki/Configuration#wiki-preferences)
   * [Layout](wiki/Configuration#wiki-layout)
