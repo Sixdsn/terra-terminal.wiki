@@ -7,7 +7,8 @@ Build
 --
 To build Terra you need to install:
  - python (>= 2.7.1)
- - python-dbus
+ - libgtk-3-dev
+ - python-dev
 
 On Debian/Ubuntu:
  - python-distutils-extra
@@ -24,6 +25,7 @@ On Debian/Ubuntu:
  - gir1.2-gtk-3.0
  - gir1.2-vte-2.90
  - gir1.2-gdkpixbuf-2.0
+ - python-dbus
 
 On Archlinux:
  - extra/python2
