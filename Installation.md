@@ -79,6 +79,6 @@ Create a Debian Package
 --
 In the parent folder containing your sources:
 
-`dpkg-deb --build terra-terminal`
+`sudo dpkg-buildpackage -rfakeroot -us -uc`
 
 `sudo dpkg -i terra-terminal.deb`
