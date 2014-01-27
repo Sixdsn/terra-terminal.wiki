@@ -56,20 +56,23 @@ Ex:
 
 Build
 --
+
 In a shell:
 
-$> ./setup build && sudo ./setup install
+On Debian/Ubuntu:
+`./setup build && sudo ./setup install`
+`terra`
 
-$> terra
-
-Archlinux
---
+On Archlinux
 `python2 setup.py build && sudo python2 setup.py install`
-
-to launch
-
 `python2 /usr/bin/terra`
 
 Don't be afraid of [Warnings and Errors](FAQ#build-errors-and-warnings), if terra launches then everything is ok
 
 If not then open an [Issue](Issues)
+
+Create a Debian Package
+--
+In the parent folder containing your sources:
+`dpkg-deb --build terra-terminal`
+`sudo dpkg -- terra-terminal.deb`
