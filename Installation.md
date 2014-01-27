@@ -6,23 +6,27 @@ Dependencies
 To build Terra you need to install:
  - python (>= 2.7.1)
  - python-dbus
+On Debian/Ubuntu:
  - python-distutils-extra
 
+On Archlinux:
+ - community/python2-distutils-extra
+
 To run Terra you need to install:
+
+On Debian/Ubuntu:
  - gir1.2-glib-2.0
  - gir1.2-gtk-3.0
  - gir1.2-vte-2.90
  - gir1.2-gdkpixbuf-2.0
 
-Archlinux dependencies
---
-- extra/python2
-- extra/python2-gobject
-- extra/python2-gobject2
-- extra/python2-dbus
-- extra/pygtk
-- extra/gdk-pixbuf2
-- community/python2-distutils-extra
+On Archlinux:
+ - extra/python2
+ - extra/python2-gobject
+ - extra/python2-gobject2
+ - extra/python2-dbus
+ - extra/pygtk
+ - extra/gdk-pixbuf2
 
 Sources
 --
