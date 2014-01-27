@@ -6,6 +6,7 @@ Dependencies
 To build Terra you need to install:
  - python (>= 2.7.1)
  - python-dbus
+
 On Debian/Ubuntu:
  - python-distutils-extra
 
