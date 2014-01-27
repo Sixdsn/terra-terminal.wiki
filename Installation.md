@@ -3,6 +3,8 @@
 Dependencies
 --
 
+Build
+--
 To build Terra you need to install:
  - python (>= 2.7.1)
  - python-dbus
@@ -13,6 +15,8 @@ On Debian/Ubuntu:
 On Archlinux:
  - community/python2-distutils-extra
 
+Execute
+--
 To run Terra you need to install:
 
 On Debian/Ubuntu:
