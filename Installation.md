@@ -81,4 +81,4 @@ In the parent folder containing your sources:
 
 `dpkg-deb --build terra-terminal`
 
-`sudo dpkg -- terra-terminal.deb`
+`sudo dpkg -i terra-terminal.deb`
