@@ -14,6 +14,16 @@ To run Terra you need to install:
  - gir1.2-vte-2.90
  - gir1.2-gdkpixbuf-2.0
 
+Archlinux dependencies
+--
+- extra/python2
+- extra/python2-gobject
+- extra/python2-gobject2
+- extra/python2-dbus
+- extra/pygtk
+- extra/gdk-pixbuf2
+- community/python2-distutils-extra
+
 Sources
 --
 
@@ -40,6 +50,14 @@ In a shell:
 $> ./setup build && sudo ./setup install
 
 $> terra
+
+Archlinux
+--
+`python2 setup.py build && sudo python2 setup.py install`
+
+to launch
+
+`python2 /usr/bin/terra`
 
 Don't be afraid of [Warnings and Errors](FAQ#build-errors-and-warnings), if terra launches then everything is ok
 
