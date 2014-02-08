@@ -8,7 +8,7 @@ Build
 To build Terra you need to install:
  - python (>= 2.7.1)
  - libgtk-3-dev
- - python-dev
+ - python-dev or python3-dev (depending on your python version)
 
 On Debian/Ubuntu:
  - python-distutils-extra
