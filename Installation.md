@@ -81,4 +81,4 @@ In the parent folder containing your sources:
 
 `debuild -us -uc -B`
 
-`sudo dpkg -i terra-terminal.deb`
+`sudo dpkg -i ../terra_$version_$arch.deb`
