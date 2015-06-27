@@ -52,24 +52,46 @@ Get the Testing Version (Develop):
  - Over SVN:  https://github.com/Sixdsn/terra-terminal/branches/develop
 
 Ex:
- - Get the Testing Version with GIT over SSH: git clone -b develop git@github.com:Sixdsn/terra-terminal
+ - Get the Testing Version with GIT over SSH: 
+```
+git clone -b develop git@github.com:Sixdsn/terra-terminal
+```
 
 Build
 --
 
 In a shell:
 
-On Debian/Ubuntu:
+`$> sudo ./setup install`
 
-`./setup build && sudo ./setup install`
+or
 
-`terra`
+`$> sudo pip install .`
 
-On Archlinux
+then
 
-`python2 setup.py build && sudo python2 setup.py install`
+`$>terra`
 
-`python2 /usr/bin/terra`
+
+Development Install
+--
+```
+$> pip install --user --editable .
+$> ./main/terra
+```
+
+or
+
+```
+$> echo "export PATH=$PATH:$HOME/.local/bin" > ~/.bashrc
+$> terra
+```
+
+With --editable, you can start changing any file, and the changes will be picked up immediately.
+
+Uninstall
+--
+`$> sudo pip uninstall terra`
 
 Don't be afraid of [Warnings and Errors](FAQ#build-errors-and-warnings), if terra launches then everything is ok
 
