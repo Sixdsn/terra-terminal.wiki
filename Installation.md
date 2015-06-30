@@ -103,4 +103,6 @@ In the parent folder containing your sources:
 
 `debuild -us -uc -B`
 
+For Ubuntu, add this at the end of debuild command: `--lintian-opts --profile debian`
+
 `sudo dpkg -i ../terra_$version_$arch.deb`
